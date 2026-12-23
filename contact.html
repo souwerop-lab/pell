@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Request a quote: tell us about your space | Pell Studio</title>
+<link rel="canonical" href="https://souwerop-lab.github.io/pell/contact.html">
+<meta name="theme-color" content="#ffffff">
+<!--seo-->
+<meta name="description" content="Send Pell Studio your property type, size, budget and timing. We reply within two working days to book a free intro call, then send a fixed fee for the first stage.">
+<!--/seo-->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=mxzv3n29">
+</head>
+<body data-page="contact">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Pell Studio home"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 26V12a11 11 0 0 1 22 0v14z" fill="currentColor"/><path d="M10 26v-7a4 4 0 0 1 8 0v7z" fill="#fff"/></svg></a>
+  <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer" data-menu-open><span></span><span></span></button>
+  <a class="pill pill-top" href="contact.html">Request a quote</a>
+</header>
+<div class="overlay" data-menu-close></div>
+<aside class="drawer" id="drawer" aria-label="Menu" aria-hidden="true" inert>
+  <div class="drawer-head">
+    <a class="brand" href="index.html" aria-label="Pell Studio home" tabindex="-1"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 26V12a11 11 0 0 1 22 0v14z" fill="currentColor"/><path d="M10 26v-7a4 4 0 0 1 8 0v7z" fill="#fff"/></svg></a>
+    <button class="close" type="button" aria-label="Close menu" data-menu-close><span></span><span></span></button>
+  </div>
+  <nav class="drawer-nav" aria-label="Main">
+    <a href="projects.html" style="--i:0">Projects</a>
+    <a href="services.html" style="--i:1">Services</a>
+    <a href="process.html" style="--i:2">Process</a>
+    <a href="about.html" style="--i:3">About</a>
+    <a href="contact.html" style="--i:4" aria-current="page">Contact</a>
+  </nav>
+  <a class="pill drawer-cta" href="contact.html">Request a quote</a>
+</aside>
+<main id="main">
+<section class="wrap pagehead"><h1>Tell us about your space</h1><p class="lede">We reply within two working days to book a free intro call, then send a fixed fee for the first stage.</p></section>
+<section class="wrap contact">
+<form class="form" novalidate data-form aria-labelledby="form-h">
+  <h2 id="form-h" class="sr">Request form</h2>
+  <fieldset class="fld"><legend>Property type</legend><div class="chips" role="radiogroup">
+    <label><input type="radio" name="type" value="Apartment" required><span>Apartment</span></label>
+    <label><input type="radio" name="type" value="House"><span>House</span></label>
+    <label><input type="radio" name="type" value="Café or shop"><span>Café or shop</span></label></div><p class="err" data-err="type" role="alert"></p></fieldset>
+  <div class="fld two-c"><div><label for="f-area">Size</label><input id="f-area" name="area" inputmode="numeric" autocomplete="off" placeholder="e.g. 900" required><p class="err" data-err="area" role="alert"></p></div>
+    <div><label for="f-unit">Unit</label><select id="f-unit" name="unit"><option>sq ft</option><option>m²</option></select></div></div>
+  <div class="fld"><label for="f-budget">Build budget (excluding our fee)</label><select id="f-budget" name="budget" required><option value="">Choose one</option><option>Under $50,000</option><option>$50,000 to $120,000</option><option>$120,000 to $250,000</option><option>$250,000 to $500,000</option><option>Over $500,000</option><option>Not sure yet</option></select><p class="err" data-err="budget" role="alert"></p></div>
+  <div class="fld"><label for="f-timing">When do you want to start?</label><select id="f-timing" name="timing" required><option value="">Choose one</option><option>Within 1 month</option><option>In 1 to 3 months</option><option>In 3 to 6 months</option><option>Just exploring</option></select><p class="err" data-err="timing" role="alert"></p></div>
+  <div class="fld"><label for="f-city">Location</label><input id="f-city" name="city" autocomplete="address-level2" placeholder="Neighbourhood or town" required><p class="err" data-err="city" role="alert"></p></div>
+  <div class="fld two-c"><div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required><p class="err" data-err="name" role="alert"></p></div>
+    <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required><p class="err" data-err="email" role="alert"></p></div></div>
+  <div class="fld"><label for="f-phone">Phone <span class="opt">optional</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="416 555 0100"><p class="err" data-err="phone" role="alert"></p></div>
+  <div class="fld"><label for="f-note">What would you like to change? <span class="opt">optional</span></label><textarea id="f-note" name="note" rows="4"></textarea></div>
+  <div class="fld"><label class="check-l"><input type="checkbox" name="consent" required><span>I agree that Pell Studio may use these details to reply to my request. <a href="legal.html#privacy">Privacy</a></span></label><p class="err" data-err="consent" role="alert"></p></div>
+  <button class="pill big" type="submit">Send request</button>
+  <p class="demo-note">This is a demo: the form checks your answers but sends nothing.</p>
+</form>
+<div class="sent" data-sent hidden tabindex="-1" role="status"><h2>Request received</h2><p>Thank you, <span data-s="name"></span>. We will write to <span data-s="email"></span> within two working days.</p>
+  <dl class="sum"><div><dt>Property</dt><dd data-s="type"></dd></div><div><dt>Size</dt><dd data-s="size"></dd></div><div><dt>Build budget</dt><dd data-s="budget"></dd></div><div><dt>Start</dt><dd data-s="timing"></dd></div><div><dt>Location</dt><dd data-s="city"></dd></div></dl>
+  <button class="pill pill-line" type="button" data-edit>Edit details</button></div>
+<aside class="side"><h2>Studio</h2><p>48 Ossington Row<br>Toronto, ON M6J 2Z5</p><p>Mon to Fri, 9:00 to 17:30. Studio visits by appointment.</p>
+  <h2>Reach us</h2><p><a class="ul" href="mailto:hello@pellstudio.example">hello@pellstudio.example</a></p><p><a class="ul" href="tel:+14165550142">+1 416 555 0142</a></p>
+  <h2>What happens next</h2><ol class="next-s"><li>We read your answers and book a free 30-minute intro call.</li><li>After the call we send the fixed fee in writing. Prices on this site say "from" because the final figure depends on size and scope.</li><li>If you agree, we book the site visit.</li></ol></aside>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand"><a class="brand brand-wide" href="index.html" aria-label="Pell Studio home"><svg class="mark" viewBox="0 0 28 28" aria-hidden="true"><path d="M3 26V12a11 11 0 0 1 22 0v14z" fill="currentColor"/><path d="M10 26v-7a4 4 0 0 1 8 0v7z" fill="#fff"/></svg><span>Pell Studio</span></a><p>Interior design for apartments, houses and small cafés in Toronto.</p></div>
+    <div><h2 class="foot-h">Studio</h2><p>48 Ossington Row<br>Toronto, ON M6J 2Z5</p><p>Mon to Fri, 9:00 to 17:30. Studio visits by appointment.</p></div>
+    <div><h2 class="foot-h">Explore</h2><ul><li><a href="projects.html">Projects</a></li><li><a href="services.html">Services</a></li><li><a href="process.html">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h2 class="foot-h">Contact</h2><ul><li><a href="mailto:hello@pellstudio.example">hello@pellstudio.example</a></li><li><a href="tel:+14165550142">+1 416 555 0142</a></li><li><a href="legal.html#privacy">Privacy</a></li><li><a href="legal.html#terms">Terms</a></li></ul></div>
+  </div>
+  <div class="wrap foot-base"><p class="demo">Demo project. The company is fictional.</p><p>No cookies, no tracking.</p></div>
+</footer>
+<script src="assets/site.js?v=mxzv3n29" defer></script>
+</body>
+</html>

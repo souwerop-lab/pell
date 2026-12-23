@@ -1,0 +1,40 @@
+# Pell Studio
+
+> Demo project: Pell Studio, a fictional interior design studio in Toronto. Apartments, houses and small cafés, with fixed fees, measured drawings and site visits to handover.
+
+## About
+
+Fictional interior design studio in Toronto working on apartments, houses and small cafés.
+
+- Location: 48 Ossington Row, Toronto, ON, M6J 2Z5, CA
+- Area served: Toronto, Muskoka, Prince Edward County
+- Opening hours: Mo-Fr 09:00-17:30
+- Price range: $$$
+
+## Services and prices
+
+- Consultation: 90-minute visit to your space with written notes, priorities and a rough budget range. — 450 CAD
+- Concept design: Measured survey, two layout options, material and colour board, budget range. — from 4,800 CAD
+- Full design, start to finish: Concept, construction drawings, contractor tender, orders and site visits to handover. — from 14,500 CAD
+- Café and small shop fit-out: Layout around your service flow, counter, seating and lighting, permit drawings and supplier orders. — from 9,800 CAD
+
+## Contact
+
+- Email: hello@pellstudio.example
+- Phone: +1 416 555 0142
+- Address: 48 Ossington Row, Toronto, ON, M6J 2Z5, CA
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/pell/): Pell Studio: interior design for homes and cafés in Toronto
+- [About Pell Studio | Interior design in Toronto](https://souwerop-lab.github.io/pell/about.html)
+- [Annex Flat: apartment project by Pell Studio](https://souwerop-lab.github.io/pell/annex-flat.html)
+- [Request a quote: tell us about your space | Pell Studio](https://souwerop-lab.github.io/pell/contact.html)
+- [Dundas Café: commercial project by Pell Studio](https://souwerop-lab.github.io/pell/dundas-cafe.html)
+- [High Park Semi: house project by Pell Studio](https://souwerop-lab.github.io/pell/high-park-semi.html)
+- [Privacy and terms | Pell Studio](https://souwerop-lab.github.io/pell/legal.html)
+- [Leslieville Loft: apartment project by Pell Studio](https://souwerop-lab.github.io/pell/leslieville-loft.html)
+- [Muskoka Lake House: house project by Pell Studio](https://souwerop-lab.github.io/pell/muskoka-lake-house.html)
+- [How a project runs | Pell Studio](https://souwerop-lab.github.io/pell/process.html)
+- [Projects: apartments, houses and cafés | Pell Studio](https://souwerop-lab.github.io/pell/projects.html)
+- [Services and fees | Pell Studio](https://souwerop-lab.github.io/pell/services.html)
